@@ -1,0 +1,133 @@
+:root {
+	--brand--7: #f2f4f0;
+	--brand--6: #e6e9e2;
+	--brand--5: #d9ded3;
+	--brand--4: #cdd3c5;
+	--brand--3: #c0c8b6;
+	--brand--2: #b4bda8;
+	--brand--1: #a7b299;
+	--brand: #9ba78b;
+	--brand-1: #8e9c7c;
+	--brand-2: #82916e;
+	--brand-3: #758363;
+	--brand-4: #687458;
+	--brand-5: #5b664d;
+	--brand-6: #4e5742;
+	--brand-7: #414937;
+
+	--bg: var(--brand--4);
+	--bg-card: white;
+	--text: #555;
+}
+
+html,
+body {
+	background-color: var(--bg);
+	margin: 0;
+	padding: 0;
+}
+
+main.main {
+	margin-inline: auto;
+	padding-top: 1em;
+	width: 60%;
+}
+
+header {
+	align-items: center;
+	background-color: var(--brand-1);
+	color: var(--brand--3);
+	display: flex;
+	flex-wrap: wrap;
+	font-family: 'HeaderTitle', sans-serif;
+	font-size: 120%;
+	justify-content: space-between;
+	padding-block: 0;
+	padding-inline: 1.5em;
+
+	.title {
+		a.site-title {
+			text-shadow: 0.075rem 0.075rem 0.075rem black;
+			color: inherit;
+			font-size: 1.25em;
+			font-style: italic;
+			font-weight: bold;
+			letter-spacing: 0.1em;
+			margin-block: 0;
+			margin-bottom: 1em;
+			padding-top: 2em;
+			text-decoration: none;
+			transition: color 400ms;
+
+			&:hover {
+				color: var(--brand--6);
+			}
+		}
+	}
+
+	nav.main-nav {
+		text-shadow: 0.075rem 0.075rem 0.075rem black;
+		color: inherit;
+		letter-spacing: 0.1em;
+
+		ul {
+			font-size: 1em;
+			font-weight: bold;
+			justify-content: space-between;
+			margin: 0;
+			padding: 0;
+			padding-block: 0.125em;
+			list-style-type: none;
+			display: flex;
+			gap: 1.5rem;
+
+			a {
+				color: inherit;
+				transition: color 400ms;
+				text-decoration: none;
+
+				&:hover {
+					color: var(--brand--6);
+				}
+			}
+		}
+	}
+}
+
+section.card {
+	background-color: var(--bg-card);
+	box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
+	padding: 1em;
+}
+
+.width40,
+.w-40 {
+	width: 40%;
+	margin: 0 auto;
+}
+.width50,
+.w-50 {
+	width: 50%;
+	margin: 0 auto;
+}
+.width60,
+.w-60 {
+	width: 60%;
+	margin: 0 auto;
+}
+.width70,
+.w-70 {
+	width: 70%;
+	margin: 0 auto;
+	padding: 0;
+}
+.w-80 {
+	width: 80%;
+	margin: 0 auto;
+	padding: 0;
+}
+.w-90 {
+	width: 90%;
+	margin: 0 auto;
+	padding: 0;
+}
