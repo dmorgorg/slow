@@ -1,6 +1,11 @@
 <script>
 	import { formattedDate } from '#lib/utils.js';
+	import { setGallery } from '#lib/gallery.svelte.js';
+	import ImageModal from '#lib/components/ImageModal.svelte';
+
 	let { data } = $props();
+
+	const gallery = setGallery();
 
 	let title = $derived(data.meta.title);
 	let date = $derived(data.meta.date);
@@ -28,6 +33,8 @@
 	</hgroup>
 	<PostContent />
 </main>
+
+<ImageModal {gallery} />
 
 <style>
 	/* main {

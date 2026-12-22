@@ -29,7 +29,7 @@ body {
 main.main {
   margin-inline: auto;
   padding-top: 1em;
-  width: 60%;
+  width: 50%;
 }
 
 header {
@@ -89,6 +89,9 @@ section.card {
   background-color: var(--bg-card);
   box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
   padding: 1em;
+}
+section.card + section.card {
+  margin-top: 3em;
 }
 
 .width40,
