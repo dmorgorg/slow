@@ -44,6 +44,7 @@ description: 'Partway back...'
   import img27 from '#lib/images/2024/04/2024-04-10-170621.jpg?enhanced';
   import img28 from '#lib/images/2024/04/2024-04-10-170742.jpg?enhanced';
   import img29 from '#lib/images/2024/04/2024-04-10-171352.jpg?enhanced'; 
+  import img30 from '#lib/images/2024/01/2024-01-06-203738.jpg?enhanced'; 
   import DayCardHGroup from '#lib/components/DayCardHGroup.svelte' 
   // import FormattedDate from '$lib/components/FormattedDate.svelte'
 </script>
@@ -66,6 +67,7 @@ description: 'Partway back...'
 <EImg
   src={img01}
   alt="crows, murdering it"
+  caption="crows, murdering it"
 />
 
 <p> The path narrowed, along a slim dyke with a lake on one side and dry paddy fields on the other. The lake was pretty, the path less so. It disappeared for a while where a drainage entered from the fields, and I dropped down and pushed across a slimy creek. The water felt hot. Pushing up the other side, something felt wrong with one of my Chacos sandals, the right one, and I looked down to see that the outside strap at the back had detached from the sole and was flapping uselessly.</p>
@@ -82,9 +84,10 @@ description: 'Partway back...'
 <p> With the sun so high in the sky, my sense of direction can be suspect. Wrong again, turn around, retrace the part of the route I'd ridden after my paddy field sojourn, and continue on the road I should have been on in the first place. Wahoo, or Komoot, or whatever had sent me right (wrongly) when left would have been right (correct). Too much time and energy wasted and the sun was baking. It was the hottest day so far.</p>
 
 <div class="w-60">
-  <Img
-    src="/images/screenshots/2024-01-06-203738.png"
+  <EImg
+    src={img30}
     alt="temperature reading"
+    caption="Toasty!"
   />
 </div>
 
@@ -241,7 +244,7 @@ description: 'Partway back...'
 
 <section class="card">
 A pleasant few lazy days ensued. One walk up to the next town/village with a Buddha commanding a view over the valley. One tuktuk ride down to the nearby town to get funds from the ATM. Sandals 'repaired' by an acquaintance of the housekeeper. The straps are now stitched into the sole (both of them!) and presumably the straps are cut short. It's hard to say how long this repair will last but I won't risk another tour with them - a new pair is due to arrive in London before I set off to Spain. The repair cost 200/-, less than a Canadian dollar.
-  
+
 <EImg
     src={img20}
     alt="Knuckles view"

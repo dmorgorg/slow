@@ -13,7 +13,7 @@
 	{#each data.posts as post, index}
 		<!-- {#if !limit || index <= limit - 1} -->
 		<li class="post">
-			<a href={post.slug}>
+			<a href="/{post.slug}">
 				<PostCard
 					img={post.coverImage}
 					title={post.title}

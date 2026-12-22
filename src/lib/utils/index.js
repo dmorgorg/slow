@@ -53,4 +53,6 @@ const fetchPosts = async ({ offset = 0, limit = postsPerPage, category = '' } = 
 	};
 };
 
+export const countPosts = () => Object.keys(import.meta.glob('/src/lib/posts/*/*.md')).length;
+
 export default fetchPosts;

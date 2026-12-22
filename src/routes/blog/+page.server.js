@@ -1,9 +1,3 @@
-export const load = async ({ url, fetch }) => {
-	const postResponse = await fetch(`${url.origin}/api/posts.json`);
-	const posts = await postResponse.json();
+import { loadBlogPage } from '#lib/utils/blog.js';
 
-	// const totalRes = await fetch(`${url.origin}/api/posts/count`);
-	// const total = await totalRes.json();
-
-	return { posts };
-};
+export const load = () => loadBlogPage(1);

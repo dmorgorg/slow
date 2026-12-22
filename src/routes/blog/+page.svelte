@@ -1,12 +1,8 @@
 <!-- src/routes/blog/+page.svelte -->
 <script>
-	import Banner from '#lib/components/Banner.svelte';
-	import PostsList from '#lib/components/PostsList.svelte';
+	import BlogPage from '#lib/components/BlogPage.svelte';
+
 	let { data } = $props();
 </script>
 
-<main class="main">
-	<Banner />
-	<h1>Blog Entries</h1>
-	<PostsList {data} />
-</main>
+<BlogPage {data} />
