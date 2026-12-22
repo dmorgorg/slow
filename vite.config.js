@@ -18,7 +18,7 @@ function skipAvif() {
 
 export default defineConfig({
 	plugins: [
-		skipAvif(),
+		// skipAvif(),
 		mdsvex({ extensions: ['.svx', '.md'] }),
 		enhancedImages(),
 		sveltekit({
