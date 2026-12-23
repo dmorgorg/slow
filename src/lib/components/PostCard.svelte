@@ -21,7 +21,9 @@
 			<div class="title">{@html title}</div>
 			<div class="date">{formattedDate(date)}</div>
 		</div>
-		<div class="description">{@html description}</div>
+		{#if description}
+			<div class="description">{@html description}</div>
+		{/if}
 	</div>
 </div>
 
@@ -64,16 +66,16 @@
 		text-decoration: none;
 	}
 	.date {
-		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 		font-size: 70%;
-		font-weight: bold;
+		// font-weight: bold;
 		padding-block: 0;
 		margin-block-end: 1rem;
 	}
 	.description {
 		color: var(--text-light);
 		font-family: 'italicText', italic;
-		font-size: 70%;
+		font-size: 60%;
 	}
 	.card:hover {
 		.title {

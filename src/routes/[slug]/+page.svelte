@@ -26,21 +26,19 @@
 	<!-- investigate and add more tags - open graph, ... -->
 </svelte:head>
 
-<main class="main">
-	<hgroup class="title-date">
-		<h1 class="title">{@html title}</h1>
-		<p class="published">Published on {@html formattedDate(date)}</p>
-	</hgroup>
-	<PostContent />
-</main>
+<div class="wrapper">
+	<main class="main">
+		<hgroup class="title-date">
+			<h1 class="title">{@html title}</h1>
+			<p class="published">Published on {@html formattedDate(date)}</p>
+		</hgroup>
+		<PostContent />
+	</main>
+</div>
 
 <ImageModal {gallery} />
 
-<style>
-	/* main {
-		margin-inline: auto;
-		width: 50%;
-	} */
+<style class="scss">
 	hgroup.title-date {
 		align-items: center;
 		background-color: var(--bg-card);
@@ -50,20 +48,20 @@
 		font-family: HeaderTitle;
 		font-style: italic;
 		flex-direction: column;
-		letter-spacing: 0.1em;
+		letter-spacing: 0.15em;
 		margin-block: 2em;
 		padding-bottom: 0;
 		h1.title {
 			margin-block: 0;
 			text-shadow: 0.05rem 0.05rem 0.05rem black;
-			/* background: pink; */
 		}
 		p.published {
 			color: var(--text);
+			font-family: italicText;
+			font-size: 60%;
 			font-style: italic;
-			font-weight: bold;
+			letter-spacing: 0.025em;
 			margin-block: 0.5em;
-			/* background: yellow; */
 		}
 	}
 </style>

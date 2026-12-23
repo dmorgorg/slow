@@ -19,16 +19,31 @@
   --text: #555;
 }
 
+*,
+:after,
+:before {
+  box-sizing: border-box;
+}
+
 html,
 body {
   background-color: var(--bg);
   margin: 0;
+  overflow-y: hidden;
   padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+html div.wrapper,
+body div.wrapper {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-color: var(--brand-2) var(--bg);
 }
 
 main.main {
   margin-inline: auto;
-  padding-top: 1em;
   width: 50%;
 }
 
@@ -88,10 +103,15 @@ header nav.main-nav ul a:hover {
 section.card {
   background-color: var(--bg-card);
   box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
-  padding: 1em;
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: system-ui, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 70%;
+  margin-block: 2rem;
+  padding: 1.5em;
 }
-section.card + section.card {
-  margin-top: 3em;
+section.card p {
+  padding-inline: 1em;
 }
 
 .width40,
