@@ -68,7 +68,6 @@
 	.date {
 		font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 		font-size: 70%;
-		// font-weight: bold;
 		padding-block: 0;
 		margin-block-end: 1rem;
 	}
