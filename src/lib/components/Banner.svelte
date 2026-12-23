@@ -26,7 +26,6 @@
 			text-shadow: 0.05rem 0.05rem 0.05rem black;
 			font-family: 'HeaderTitle', serif;
 			font-size: 200%;
-			// font-style: italic;
 			font-weight: bold;
 			letter-spacing: 0.075em;
 			margin: -0.5em auto 0 auto;
