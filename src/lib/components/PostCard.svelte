@@ -53,23 +53,27 @@
 	}
 	.title {
 		color: var(--brand-1);
-		font-family: 'SCSHeaders', sans-serif;
+		font-family: 'HeaderTitle', sans-serif;
 		font-size: 125%;
 		font-style: italic;
 		font-weight: bold;
 		letter-spacing: 0.125rem;
-		line-height: 1.5;
+		line-height: 1.125;
 		padding-block: 0.25em;
 		margin-block: 0;
 		text-decoration: none;
 	}
 	.date {
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		font-size: 70%;
+		font-weight: bold;
 		padding-block: 0;
 		margin-block-end: 1rem;
 	}
 	.description {
 		color: var(--text-light);
 		font-family: 'italicText', italic;
+		font-size: 70%;
 	}
 	.card:hover {
 		.title {

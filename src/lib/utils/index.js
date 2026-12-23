@@ -1,4 +1,11 @@
 import { postsPerPage } from '#lib/config.js';
+import { parseFrontmatter } from '#lib/utils/frontmatter.js';
+
+// Posts are read as raw text: importing them would compile each one and process all its images
+const postSources = import.meta.glob('/src/lib/posts/*/*.md', {
+	query: '?raw',
+	import: 'default'
+});
 
 // Lazy so only the covers of the posts actually returned are processed
 const coverLoaders = Object.fromEntries(
@@ -14,8 +21,8 @@ const loadCover = (coverImage) => coverLoaders[coverImage?.split('/').pop()]?.()
 
 const fetchPosts = async ({ offset = 0, limit = postsPerPage, category = '' } = {}) => {
 	const posts = await Promise.all(
-		Object.entries(import.meta.glob('/src/lib/posts/*/*.md')).map(async ([path, resolver]) => {
-			const { metadata } = await resolver();
+		Object.entries(postSources).map(async ([path, load]) => {
+			const metadata = parseFrontmatter(await load());
 			const slug = path.split('/').pop().slice(0, -3);
 			return { ...metadata, slug };
 		})
@@ -53,6 +60,6 @@ const fetchPosts = async ({ offset = 0, limit = postsPerPage, category = '' } = 
 	};
 };
 
-export const countPosts = () => Object.keys(import.meta.glob('/src/lib/posts/*/*.md')).length;
+export const countPosts = () => Object.keys(postSources).length;
 
 export default fetchPosts;

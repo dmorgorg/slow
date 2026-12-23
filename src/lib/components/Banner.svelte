@@ -22,8 +22,10 @@
 		h3 {
 			color: var(--brand-1);
 			text-shadow: 0.05rem 0.05rem 0.05rem black;
-			font-family: 'SCSHeaders', serif;
-			font-size: 150%;
+			font-family: 'HeaderTitle', serif;
+			font-size: 200%;
+			// font-style: italic;
+			font-weight: bold;
 			letter-spacing: 0.075em;
 			margin: -0.5em auto 0 auto;
 			padding: 0;
@@ -31,7 +33,8 @@
 
 		div {
 			text-align: center;
-			font-size: 90%;
+			font-family: italicText;
+			font-size: 70%;
 		}
 	}
 	/* @media (max-width: 675px) {
