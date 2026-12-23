@@ -16,6 +16,8 @@
 		flex-direction: column;
 		font-style: italic;
 		justify-content: space-between;
+		margin-block: 2em;
+		margin-top: 1em;
 		padding: 1.5em;
 		padding-bottom: 1em;
 

@@ -8,7 +8,7 @@
 
 <main class="main">
 	<Banner />
-	<h1>Blog Entries</h1>
+
 	<PostsList {data} />
 	<Pagination page={data.page} pages={data.pages} />
 </main>
