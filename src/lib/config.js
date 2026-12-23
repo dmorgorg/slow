@@ -14,10 +14,10 @@ export const navItems = [
 	{
 		title: 'Categories',
 		route: '/categories'
-	},
-
-	{
-		title: 'About',
-		route: '/about'
 	}
+
+	// {
+	// 	title: 'About',
+	// 	route: '/about'
+	// }
 ];
