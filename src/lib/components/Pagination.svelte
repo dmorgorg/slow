@@ -24,13 +24,20 @@
 	</nav>
 {/if}
 
-<style>
+<style class="scss">
 	.pagination {
+		align-items: center;
 		display: flex;
 		flex-wrap: wrap;
 		gap: 1rem;
 		justify-content: center;
 		margin-block: 2rem;
+
+		a {
+			color: inherit;
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 80%;
+		}
 	}
 
 	[aria-current='page'] {

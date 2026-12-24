@@ -6,9 +6,10 @@
 	let { data } = $props();
 </script>
 
-<main class="main">
-	<Banner />
-
-	<PostsList {data} />
-	<Pagination page={data.page} pages={data.pages} />
-</main>
+<div class="wrapper">
+	<main class="main">
+		<Banner />
+		<PostsList {data} />
+		<Pagination page={data.page} pages={data.pages} />
+	</main>
+</div>

@@ -33,6 +33,7 @@
 		box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
 		display: flex;
 		flex-direction: column;
+		font-size: 125%;
 		height: 100%;
 		&:hover {
 			box-shadow: 0.05em 0.05em 0.5em var(--brand-5);
