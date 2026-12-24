@@ -29,7 +29,7 @@
 			font-weight: bold;
 			letter-spacing: 0.075em;
 			margin: -0.5em auto 0 auto;
-			padding-block: 0.25em;
+			padding-block: 0.125em;
 		}
 
 		div {
