@@ -137,7 +137,10 @@ description: ''
   />
 </div>
 
-<p>I regained a short section of Via Verde as I approached the city. Then I had to leave it to actually ride into the city, down some steep hills (that would have to be climbed to regain the Via Verde) on minor roads, then on rocky gravel, until I arrived in Teruel somewhat disheveled and pushed my bike up a steep hill to my hotel. A wearing day in the sun.</p><br/>
+<p>I regained a short section of Via Verde as I approached the city. Then I had to leave it to actually ride into the city, down some steep hills (that would have to be climbed to regain the Via Verde) on minor roads, then on rocky gravel, until I arrived in Teruel somewhat disheveled and pushed my bike up a steep hill to my hotel. A wearing day in the sun.</p>
+
+</section>
+<section class="card">
 
 <DayCardHGroup
   where="Teruel"

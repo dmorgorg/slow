@@ -146,6 +146,9 @@ description: ''
 
 <p>I rolled into Higueruela and stopped at the first bar, La Garnacha, for a large Heineken. Zero alcohol content! Then pushed my load the remaining 300 m to the hotel. Made it! I'm here for two nights.</p><br/>
 
+</section>
+<section class="card">
+
 <DayCardHGroup
   where="Higueruerla"
   when="2025-06-22"

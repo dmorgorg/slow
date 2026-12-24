@@ -146,6 +146,7 @@ body main.main {
 }
 body main.post {
   width: 30em;
+  max-width: 90%;
 }
 
 @media (min-width: 768px) {
@@ -157,6 +158,7 @@ body main.post {
   }
   main.post {
     width: 30em;
+    max-width: 90%;
   }
 }
 @media (min-width: 1024px) {
@@ -165,11 +167,10 @@ body main.post {
   }
   main.main {
     width: 80%;
-    border: 1px solid black;
   }
   main.post {
-    border: 1px solid black;
     width: 30em;
+    max-width: 90%;
   }
 }
 @media (min-width: 1280px) {
@@ -178,10 +179,10 @@ body main.post {
   }
   main.main {
     width: 80%;
-    border: 1px solid black;
   }
   main.post {
     width: 50%;
+    max-width: 90%;
   }
 }
 .width40,

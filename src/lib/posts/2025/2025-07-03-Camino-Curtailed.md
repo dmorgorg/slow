@@ -115,6 +115,9 @@ description: ''
 
 <p>The ride next day to Madrid Principe Pio station was longer, about eight kilometres, but mainly downhill. I didn't leave the hotel until the crack of noon &ndash; checkout time &ndash; but I still had hours to wait at the station for the train's departure. A hot long wait. But then an easy ride from Le&oacute;n station to the Hostal Boccalino.</p><br/>
 
+</section>
+<section class="card">
+
 <DayCardHGroup
   where="Le&oacute;n"
   when="2025-06-29"

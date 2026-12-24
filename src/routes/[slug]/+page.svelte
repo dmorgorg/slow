@@ -1,4 +1,5 @@
 <script>
+	import InterPostNav from '#lib/components/InterPostNav.svelte';
 	import { formattedDate } from '#lib/utils.js';
 	import { setGallery } from '#lib/gallery.svelte.js';
 	import ImageModal from '#lib/components/ImageModal.svelte';
@@ -32,7 +33,9 @@
 			<h1 class="title">{@html title}</h1>
 			<p class="published">Published on {@html formattedDate(date)}</p>
 		</hgroup>
+		<InterPostNav thisSlug={data.meta.slug} />
 		<PostContent />
+		<InterPostNav thisSlug={data.meta.slug} />
 	</main>
 </div>
 
