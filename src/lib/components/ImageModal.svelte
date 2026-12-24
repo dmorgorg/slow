@@ -115,7 +115,8 @@
 		</div>
 		<div
 			class="preview-container"
-			style:--max-image-width="{(80 * gallery.current.image.img.w) / gallery.current.image.img.h}dvh"
+			style:--max-image-width="{(80 * gallery.current.image.img.w) /
+				gallery.current.image.img.h}dvh"
 			onoutroend={() => dialog?.close()}
 			transition:scale={{ start: 0.8, duration: ms(600) }}
 		>
@@ -138,8 +139,16 @@
 								}
 								previewVisible = false;
 							}}
-							in:fly={{ x: `${gallery.direction * slideDistance}%`, opacity: 1, duration: ms(1000) }}
-							out:fly={{ x: `${-gallery.direction * slideDistance}%`, opacity: 1, duration: ms(1000) }}
+							in:fly={{
+								x: `${gallery.direction * slideDistance}%`,
+								opacity: 1,
+								duration: ms(1000)
+							}}
+							out:fly={{
+								x: `${-gallery.direction * slideDistance}%`,
+								opacity: 1,
+								duration: ms(1000)
+							}}
 						>
 							<enhanced:img src={item.image} sizes="90vw" alt={item.alt} />
 						</button>
@@ -228,9 +237,11 @@
 		margin-top: 0.5em;
 		color: white;
 		line-height: 1;
+		font-family: Arial, Helvetica, sans-serif;
 	}
 
 	.caption {
+		font-family: Arial, Helvetica, sans-serif;
 		margin-block: 0 0.4em;
 		line-height: 1.2;
 	}
