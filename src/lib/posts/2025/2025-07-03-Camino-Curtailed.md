@@ -34,9 +34,9 @@ description: ''
   distance="43.6 km, 499 m, 995.4 km to date"
 />
 
-<p>La Roda seems a somewhat nondescript small southern Spanish town but it has a pleasant, and inexpensive (36&euro;), centrally located hotel. I decided to spend two nights here: having fully appreciated the strong tailwind today, I didn't want to battle the almost as strong headwind the next day. I might not have been in need of a rest day but I can always find use for one.</p>
+<p>La Roda seems a somewhat nondescript small southern Spanish town but it has a pleasant, and inexpensive (36&euro;), centrally located hotel. I decided to spend two nights here: having fully appreciated the strong tailwind today, I didn't want to battle the almost as strong headwind forecast for the next day. I might not have been in need of a rest day but I can always find use for one.</p>
 
-<p>I checked the forecast not just for wind but for the temperatures for the next few days. Not good news.</p>
+<p>I checked the forecast not just for wind but for the temperatures for the next few days: not good news.</p>
 
 <div class="w-50">
   <EImg

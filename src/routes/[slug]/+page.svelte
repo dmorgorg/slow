@@ -27,7 +27,7 @@
 </svelte:head>
 
 <div class="wrapper">
-	<main class="main">
+	<main class="post">
 		<hgroup class="title-date">
 			<h1 class="title">{@html title}</h1>
 			<p class="published">Published on {@html formattedDate(date)}</p>

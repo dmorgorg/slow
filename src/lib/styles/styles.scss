@@ -43,11 +43,11 @@ body {
 	}
 }
 
-main.main {
-	margin-inline: auto;
-	width: 50%;
-
-	@media all {
+main {
+	&.main,
+	&.post {
+		margin-inline: auto;
+		padding-top: 0;
 	}
 }
 
@@ -121,7 +121,7 @@ section.card {
 	font-family:
 		system-ui, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue',
 		sans-serif;
-	font-size: 70%;
+	font-size: 100%;
 	margin-block: 2rem;
 	padding: 1.5em;
 
@@ -152,13 +152,29 @@ body {
 	body {
 		font-size: 20px;
 	}
-	main.main {
-		width: 80%;
+	main {
+		&.main {
+			width: 80%;
+			border: 1px solid black;
+		}
+		&.post {
+			border: 1px solid black;
+			width: 30em;
+		}
 	}
 }
 @media (min-width: 1280px) {
 	body {
 		font-size: 22px;
+	}
+	main {
+		&.main {
+			width: 80%;
+			border: 1px solid black;
+		}
+		&.post {
+			width: 50%;
+		}
 	}
 }
 
