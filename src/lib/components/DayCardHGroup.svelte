@@ -70,17 +70,16 @@
 <style>
 	hgroup {
 		font-family: var(--font-humanist);
-		/* margin-block-end: var(--size-6); */
 	}
 	h5.where {
-		color: var(--header-text);
+		color: var(--brand-2);
 		display: inline;
-		font-family: 'PostCardTitle', serif;
-		font-size: var(--font-size-6);
+		font-family: 'HeaderTitle', serif;
+		font-size: 2rem;
 		font-style: normal;
 		letter-spacing: 0.15rem;
-		margin-block: 0;
-		padding-block: 0;
+		margin-top: -1rem;
+		/* padding-block: 0; */
 		text-shadow: 0.05rem 0.05rem 0.05rem black;
 		width: 100%;
 	}
