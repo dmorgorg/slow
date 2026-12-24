@@ -115,6 +115,29 @@ section.card p {
   padding-inline: 1em;
 }
 
+blockquote {
+  background-color: var(--brand--5);
+  border-left: 4px solid var(--brand-2);
+  display: block;
+  font-family: "italicText", sans-serif;
+  font-size: 90%;
+  line-height: 1.4;
+  margin-block: var(--size-fluid-3);
+  margin-inline: auto;
+  padding: 0.5em;
+  padding-inline-start: 1em;
+  margin: 1em;
+}
+blockquote .date {
+  font-weight: bold;
+}
+blockquote p {
+  font-style: italic;
+}
+blockquote p .bold {
+  font-weight: bold;
+}
+
 body {
   font-size: 16px;
 }

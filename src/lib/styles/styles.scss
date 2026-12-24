@@ -134,6 +134,34 @@ section.card {
 	// }
 }
 
+blockquote {
+	background-color: var(--brand--5);
+	border-left: 4px solid var(--brand-2);
+	display: block;
+	font-family: 'italicText', sans-serif;
+	font-size: 90%;
+	line-height: 1.4;
+	margin-block: var(--size-fluid-3);
+	margin-inline: auto;
+	padding: 0.5em;
+	padding-inline-start: 1em;
+	margin: 1em;
+	// width: 10%;
+	// max-width: 100%;
+
+	.date {
+		font-weight: bold;
+	}
+
+	p {
+		font-style: italic;
+
+		.bold {
+			font-weight: bold;
+		}
+	}
+}
+
 body {
 	font-size: 16px;
 	main {
@@ -145,6 +173,7 @@ body {
 		}
 	}
 }
+
 @media (min-width: 768px) {
 	body {
 		font-size: 18px;
