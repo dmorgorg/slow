@@ -46,11 +46,14 @@
 		color: var(--brand-2);
 		display: flex;
 		font-family: HeaderTitle;
+		font-size: 150%;
 		font-style: italic;
 		flex-direction: column;
 		letter-spacing: 0.15em;
+		line-height: 1.1;
 		margin-bottom: 2em;
 		padding-bottom: 0;
+		text-align: center;
 		h1.title {
 			margin-block: 0;
 			text-shadow: 0.05rem 0.05rem 0.05rem black;
@@ -58,7 +61,7 @@
 		p.published {
 			color: var(--text);
 			font-family: italicText;
-			font-size: 60%;
+			font-size: 70%;
 			font-style: italic;
 			letter-spacing: 0.025em;
 			margin-block: 0.5em;
