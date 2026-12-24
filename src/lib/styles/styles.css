@@ -117,7 +117,7 @@ section.card p {
 
 blockquote {
   background-color: var(--brand--5);
-  border-left: 4px solid var(--brand-2);
+  border-left: 0.3em solid var(--brand-2);
   display: block;
   font-family: "italicText", sans-serif;
   font-size: 90%;

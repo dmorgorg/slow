@@ -136,7 +136,7 @@ section.card {
 
 blockquote {
 	background-color: var(--brand--5);
-	border-left: 4px solid var(--brand-2);
+	border-left: 0.3em solid var(--brand-2);
 	display: block;
 	font-family: 'italicText', sans-serif;
 	font-size: 90%;
@@ -146,8 +146,6 @@ blockquote {
 	padding: 0.5em;
 	padding-inline-start: 1em;
 	margin: 1em;
-	// width: 10%;
-	// max-width: 100%;
 
 	.date {
 		font-weight: bold;
