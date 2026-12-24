@@ -117,6 +117,9 @@ section.card p {
 body {
   font-size: 16px;
 }
+body main.main {
+  width: 90%;
+}
 
 @media (min-width: 768px) {
   body {
