@@ -40,20 +40,21 @@ body {
 		flex: 1;
 		overflow-y: auto;
 		scrollbar-color: var(--brand-2) var(--bg);
-		// scrollbar-width: thin;
 	}
 }
 
 main.main {
 	margin-inline: auto;
-
-	// padding-top: 1em;
 	width: 50%;
+
+	@media all {
+	}
 }
 
 header {
 	align-items: center;
 	background-color: var(--brand-1);
+	border-bottom: 1.5em solid var(--brand--4);
 	color: var(--brand--3);
 	display: flex;
 	flex-wrap: wrap;
@@ -131,6 +132,28 @@ section.card {
 	// & + section.card {
 	// 	margin-top: 3em;
 	// }
+}
+
+body {
+	font-size: 16px;
+}
+@media (min-width: 768px) {
+	body {
+		font-size: 28px;
+	}
+}
+@media (min-width: 1024px) {
+	body {
+		font-size: 22px;
+	}
+	main.main {
+		width: 80%;
+	}
+}
+@media (min-width: 1280px) {
+	body {
+		font-size: 30px;
+	}
 }
 
 .width40,

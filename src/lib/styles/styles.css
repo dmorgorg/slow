@@ -46,10 +46,10 @@ main.main {
   margin-inline: auto;
   width: 50%;
 }
-
 header {
   align-items: center;
   background-color: var(--brand-1);
+  border-bottom: 1.5em solid var(--brand--4);
   color: var(--brand--3);
   display: flex;
   flex-wrap: wrap;
@@ -114,6 +114,28 @@ section.card p {
   padding-inline: 1em;
 }
 
+body {
+  font-size: 16px;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 28px;
+  }
+}
+@media (min-width: 1024px) {
+  body {
+    font-size: 22px;
+  }
+  main.main {
+    width: 80%;
+  }
+}
+@media (min-width: 1280px) {
+  body {
+    font-size: 30px;
+  }
+}
 .width40,
 .w-40 {
   width: 40%;

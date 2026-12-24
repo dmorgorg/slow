@@ -17,7 +17,7 @@
 		font-style: italic;
 		justify-content: space-between;
 		margin-block: 2em;
-		margin-top: 1em;
+		margin-top: 0;
 		padding: 1.5em;
 		padding-bottom: 1em;
 
@@ -25,17 +25,18 @@
 			color: var(--brand-1);
 			text-shadow: 0.05rem 0.05rem 0.05rem black;
 			font-family: 'HeaderTitle', serif;
-			font-size: 200%;
+			font-size: 300%;
 			font-weight: bold;
 			letter-spacing: 0.075em;
 			margin: -0.5em auto 0 auto;
-			padding: 0;
+			// padding: 0;
+			padding-block: 0.25em;
 		}
 
 		div {
 			text-align: center;
 			font-family: italicText;
-			font-size: 70%;
+			font-size: 100%;
 		}
 	}
 	/* @media (max-width: 675px) {
