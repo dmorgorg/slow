@@ -136,16 +136,28 @@ section.card {
 
 body {
 	font-size: 16px;
-	main.main {
-		width: 90%;
+	main {
+		&.main {
+			width: 90%;
+		}
+		&.post {
+			// border: 1px solid black;
+			width: 30em;
+		}
 	}
 }
 @media (min-width: 768px) {
 	body {
 		font-size: 18px;
 	}
-	main.main {
-		width: 85%;
+	main {
+		&.main {
+			width: 85%;
+		}
+		&.post {
+			// border: 1px solid black;
+			width: 30em;
+		}
 	}
 }
 @media (min-width: 1024px) {

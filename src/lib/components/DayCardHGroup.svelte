@@ -70,6 +70,7 @@
 <style>
 	hgroup {
 		font-family: var(--font-humanist);
+		padding-top: 0;
 	}
 	h5.where {
 		color: var(--brand-2);
@@ -78,10 +79,10 @@
 		font-size: 2rem;
 		font-style: normal;
 		letter-spacing: 0.15rem;
-		margin-top: -1rem;
+		margin-top: -2em;
 		/* padding-block: 0; */
 		text-shadow: 0.05rem 0.05rem 0.05rem black;
-		width: 100%;
+		width: fit-content;
 	}
 	.when {
 		/* color: var(--header-text-light); */

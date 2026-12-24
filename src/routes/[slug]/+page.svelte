@@ -49,7 +49,7 @@
 		font-style: italic;
 		flex-direction: column;
 		letter-spacing: 0.15em;
-		margin-block: 2em;
+		margin-bottom: 2em;
 		padding-bottom: 0;
 		h1.title {
 			margin-block: 0;

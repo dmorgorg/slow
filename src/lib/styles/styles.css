@@ -121,6 +121,9 @@ body {
 body main.main {
   width: 90%;
 }
+body main.post {
+  width: 30em;
+}
 
 @media (min-width: 768px) {
   body {
@@ -128,6 +131,9 @@ body main.main {
   }
   main.main {
     width: 85%;
+  }
+  main.post {
+    width: 30em;
   }
 }
 @media (min-width: 1024px) {
