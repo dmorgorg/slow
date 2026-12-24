@@ -139,7 +139,10 @@ body {
 }
 @media (min-width: 768px) {
 	body {
-		font-size: 28px;
+		font-size: 18px;
+	}
+	main.main {
+		width: 90%;
 	}
 }
 @media (min-width: 1024px) {
