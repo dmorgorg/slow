@@ -69,11 +69,9 @@ Now, the time-consuming task of transferring ten or more years of posts from two
 	h3, h4,
 	.alkes {
 		color: var(--brand-8);
-		/* font-family: 'HeaderTitle'; */
 		font-size: 150%;
 		font-style: italic;
 		text-align: left;
-		/* margin-bottom: -1.5rem */
 	}
 	h4 {
 		font-family: sans-serif;
