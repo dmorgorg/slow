@@ -16,7 +16,6 @@
 		display: flex;
 		flex-wrap: wrap;
 		font-family: sans-serif;
-		// font-size: 1rem;
 		font-size: 0.75em;
 		justify-content: space-around;
 
