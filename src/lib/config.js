@@ -5,6 +5,7 @@ export const siteAuthor = 'Dave Morgan';
 export const email = 'dave@dmorg.org';
 
 export const postsPerPage = 12;
+export const homePostCount = 6;
 
 export const navItems = [
 	{

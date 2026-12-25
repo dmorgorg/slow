@@ -68,10 +68,6 @@
 </hgroup>
 
 <style>
-	hgroup {
-		/* font-family: var(--font-humanist); */
-		/* padding-top: 0; */
-	}
 	h5.where {
 		color: var(--brand-2);
 		font-family: 'HeaderTitle', serif;
@@ -80,7 +76,6 @@
 		letter-spacing: 0.15rem;
 		margin-top: -0.5em;
 		margin-bottom: 0;
-		/* padding-block: 0; */
 		text-shadow: 0.05rem 0.05rem 0.05rem black;
 		width: fit-content;
 	}

@@ -3,15 +3,13 @@
 	/**
 	 * @typedef {Object} Props
 	 * @property {any} data
-	 * @property {string} [limit]
 	 */
 	/** @type {Props} */
-	let { data, limit = '' } = $props();
+	let { data } = $props();
 </script>
 
 <ul class="posts-list">
 	{#each data.posts as post, index}
-		<!-- {#if !limit || index <= limit - 1} -->
 		<li class="post">
 			<a href="/{post.slug}">
 				<PostCard
@@ -22,7 +20,6 @@
 				/>
 			</a>
 		</li>
-		<!-- {/if} -->
 	{/each}
 </ul>
 
