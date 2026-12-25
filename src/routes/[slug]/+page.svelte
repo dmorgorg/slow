@@ -42,6 +42,9 @@
 <ImageModal {gallery} />
 
 <style class="scss">
+	main {
+		padding-bottom: 2rem;
+	}
 	hgroup.title-date {
 		align-items: center;
 		background-color: var(--bg-card);

@@ -57,15 +57,13 @@
 	.row {
 		display: flex;
 		justify-content: space-between;
-		margin-block-end: 1.5rem;
-		padding-block-start: 1.25rem;
+		margin-block: -1em;
 	}
 
 	.col {
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		line-height: 1.5;
 
 		&.right {
 			text-align: right;
@@ -76,15 +74,16 @@
 	}
 	button {
 		background-color: var(--bg-card);
-		border-radius: var(--radius-3);
-		border: 1px solid var(--border-light);
-		box-shadow: var(--box-shadow);
-		margin-block: 0;
-		padding: 0.25rem 1rem;
+		border-radius: 1em;
+		border: none;
+		box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
+		color: red;
+		padding: 0.35rem 1rem 0.1rem 1rem;
+
+		vertical-align: middle;
 
 		&:hover {
-			border: 1px solid var(--border-dark);
-			box-shadow: var(--box-shadow-hover);
+			box-shadow: 0.05em 0.05em 0.5em var(--brand-4);
 		}
 	}
 	a {
@@ -93,6 +92,7 @@
 		&.title {
 			color: var(--text);
 			display: block;
+			font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 			font-weight: 500;
 			padding-block-start: 0.25rem;
 		}
