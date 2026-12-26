@@ -65,9 +65,7 @@
 			border-radius: 0.2em;
 			color: var(--text);
 			padding-inline: 0.5em;
-			// padding-block-start: 0.35em;
 			text-align: center;
-			// line-height: 1;
 		}
 
 		a {
