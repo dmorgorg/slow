@@ -66,8 +66,7 @@ Now, the time-consuming task of transferring ten or more years of posts from two
 	* {
 		font-family: sans-serif;
 	}
-	h3, h4,
-	.alkes {
+	h3, h4{
 		color: var(--brand-8);
 		font-size: 150%;
 		font-style: italic;
