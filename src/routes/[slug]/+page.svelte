@@ -37,11 +37,11 @@
 		<PostContent />
 		<InterPostNav thisSlug={data.meta.slug} />
 
-		<!-- <div class="tags"> -->
-		{#each data.meta.categories as category}
-			<span class="tag">{@html category}</span>
-		{/each}
-		<!-- </div> -->
+		<div class="tags">
+			{#each data.meta.categories as category}
+				<span class="tag">{@html category}</span>
+			{/each}
+		</div>
 	</main>
 </div>
 
@@ -77,6 +77,29 @@
 			font-style: italic;
 			letter-spacing: 0.025em;
 			margin-block: 0.5em;
+		}
+	}
+
+	.tags {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		align-items: center;
+		margin-block-start: 3rem;
+		margin-block-end: 1rem;
+	}
+	.tag {
+		background-color: var(--bg-card);
+		border-radius: var(--border-radius);
+		box-shadow: var(--box-shadow);
+		color: var(--text);
+		font-size: 90%;
+		padding-inline: 0.5rem;
+		margin-inline: 0.5rem;
+		margin-block: 0.25rem;
+
+		&:hover {
+			box-shadow: var(--box-shadow-hover);
 		}
 	}
 </style>
