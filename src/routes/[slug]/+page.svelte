@@ -85,18 +85,19 @@
 		flex-wrap: wrap;
 		justify-content: center;
 		align-items: center;
-		margin-block-start: 3rem;
-		margin-block-end: 1rem;
+		margin-block-start: 5em;
+		margin-block-end: 1em;
 	}
 	.tag {
 		background-color: var(--bg-card);
-		border-radius: var(--border-radius);
-		box-shadow: var(--box-shadow);
+		border-radius: 0.25em;
+		box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
 		color: var(--text);
 		font-size: 90%;
-		padding-inline: 0.5rem;
-		margin-inline: 0.5rem;
-		margin-block: 0.25rem;
+		padding-block: 0.25em;
+		padding-inline: 0.75rem;
+		margin-inline: 0.5em;
+		margin-block: 0.35em;
 
 		&:hover {
 			box-shadow: var(--box-shadow-hover);

@@ -19,30 +19,32 @@
 <svelte:head>
 	<title>{config.siteTitle}</title>
 </svelte:head>
+<div class="wrapper">
+	<main class="main">
+		<!-- <Banner /> -->
+		<h3>Blog Categories:</h3>
+		<!-- <p>Ctrl+Click to combine tags.</p> -->
+		<CategoryCloud {data} bind:selected />
 
-<main id="main">
-	<!-- <Banner /> -->
-	<h3>Blog Categories/Tags:</h3>
-	<p>Ctrl+Click to combine tags.</p>
-	<CategoryCloud {data} bind:selected />
-
-	{#if selected.length}
-		<p>
-			{matches.length} matching {matches.length === 1 ? 'post' : 'posts'} for {@html selected.join(
-				' + '
-			)}
-			<button onclick={() => (selected = [])}>Clear</button>
-		</p>
-		<PostsList data={{ posts: matches }} />
-	{/if}
-</main>
+		{#if selected.length}
+			<!-- <p>
+				{matches.length} matching {matches.length === 1 ? 'post' : 'posts'} for {@html selected.join(
+					' + '
+				)}
+				<button onclick={() => (selected = [])}>Clear</button>
+			</p> -->
+			<PostsList data={{ posts: matches }} />
+		{/if}
+	</main>
+</div>
 
 <style>
 	h3 {
-		color: var(--text);
-		font-family: SCSHeaders, serif;
+		color: var(--brand-3);
+		font-family: HeaderTitle, serif;
 		font-size: 300%;
 		letter-spacing: 0.25rem;
 		margin-inline: auto;
+		text-shadow: 0.05rem 0.05rem 0.05rem black;
 	}
 </style>

@@ -31,6 +31,8 @@
 	}
 </script>
 
+<!-- <div class="wrapper">
+	<main class="main"> -->
 <div class="cloud">
 	{#each sizedCategories as category}
 		<div class="tag">
@@ -48,42 +50,45 @@
 	{/each}
 </div>
 
+<!-- </main>
+</div> -->
+
 <style lang="scss">
 	.cloud {
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
 		align-items: center;
-
-		margin-block-start: 1.5rem;
+		margin-block: 2.5em;
 
 		.tag {
+			border-radius: 0.2em;
 			color: var(--text);
-			padding-inline: 0.5rem;
+			padding-inline: 0.5em;
+			// padding-block-start: 0.35em;
 			text-align: center;
-			line-height: 1;
+			// line-height: 1;
 		}
 
 		a {
-			border-radius: var(--border-radius-med);
-			border: 2px solid var(--border-light);
 			color: var(--text);
-			color: var(--header-text-dark);
 			display: flex;
 			margin-block: 0.125rem;
 			padding-inline: 0.5rem;
-			padding-block-start: 0;
+			padding-block-start: 0.25em;
 			padding-block-end: 0.25rem;
 			text-decoration: none;
-			line-height: 1.2;
+			line-height: 1;
 
 			&:hover {
 				background: var(--bg-card);
-				box-shadow: var(--box-shadow-hover);
+				border-radius: 0.5em;
+				box-shadow: 0.05em 0.05em 0.5em var(--brand-1);
 				color: var(--brand-5);
 			}
 			&.selected {
 				background: var(--brand-1);
+				border-radius: 0.5em;
 				color: white;
 			}
 		}
