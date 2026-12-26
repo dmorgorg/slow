@@ -36,6 +36,12 @@
 		<InterPostNav thisSlug={data.meta.slug} />
 		<PostContent />
 		<InterPostNav thisSlug={data.meta.slug} />
+
+		<div class="tags">
+			{#each data.meta.categories as category}
+				<span class="tag">{@html category}</span>
+			{/each}
+		</div>
 	</main>
 </div>
 
