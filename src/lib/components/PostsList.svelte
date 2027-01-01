@@ -25,12 +25,16 @@
 
 <style>
 	.posts-list {
-		display: grid;
+		display: flex;
+		flex-wrap: wrap;
 		gap: 2em;
-		grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
-		grid-template-rows: repeat(auto-fit);
+		justify-content: center;
 		list-style-type: none;
 		padding: 0;
+	}
+
+	.post {
+		flex: 0 1 14rem;
 	}
 
 	a {
